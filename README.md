@@ -21,6 +21,10 @@ Tested on Pixel 2 `FA7971A05664`, Android Q API 28:
 
 Windows desktop was checked only as a sanity pass. The Flutter desktop shell builds and launches, but `flutter_embed_unity` 2.0.0 only implements Android/iOS, so Windows shows `Unsupported platform: TargetPlatform.windows`.
 
+## Risk Review
+
+- [`flutter_embed_unity` upstream risk report](docs/flutter_embed_unity_upstream_risk_report.md): Yellow — Android A1 passed, but iOS/F1 and fork/vendor gates are required before any M6 host-shell decision.
+
 ## Main Files
 
 - Flutter UI: `lib/main.dart`

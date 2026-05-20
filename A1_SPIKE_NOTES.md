@@ -44,6 +44,11 @@ Windows desktop quick check:
 
 Note: `flutter_embed_unity` 2.0.0 pulls the Unity 6000 Android implementation by default, so this spike explicitly adds `flutter_embed_unity_2022_3_android`.
 
+## Upstream Risk Review
+
+- Report: [`flutter_embed_unity` upstream risk report](docs/flutter_embed_unity_upstream_risk_report.md)
+- Final rating: **Yellow**. Android A1 passed, but iOS/F1 and fork/vendor gates are required before any M6 host-shell decision.
+
 ## How Embedding Works
 
 - Unity exports an Android Library into `android/unityLibrary`.
