@@ -24,6 +24,7 @@ Windows desktop was checked only as a sanity pass. The Flutter desktop shell bui
 ## Risk Review
 
 - [`flutter_embed_unity` upstream risk report](docs/flutter_embed_unity_upstream_risk_report.md): Yellow — Android A1 passed, but iOS/F1 and fork/vendor gates are required before any M6 host-shell decision.
+- [F1 iOS Unity embed runbook](docs/F1_IOS_RUNBOOK.md)
 
 ## Main Files
 

@@ -48,6 +48,7 @@ Note: `flutter_embed_unity` 2.0.0 pulls the Unity 6000 Android implementation by
 
 - Report: [`flutter_embed_unity` upstream risk report](docs/flutter_embed_unity_upstream_risk_report.md)
 - Final rating: **Yellow**. Android A1 passed, but iOS/F1 and fork/vendor gates are required before any M6 host-shell decision.
+- F1 iOS verification should follow `docs/F1_IOS_RUNBOOK.md`.
 
 ## How Embedding Works
 
