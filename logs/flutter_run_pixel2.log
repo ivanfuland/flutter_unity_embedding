@@ -1,0 +1,40 @@
+Launching lib\main.dart on Pixel 2 in debug mode...
+Running Gradle task 'assembleDebug'...                          
+Your project is configured with Android NDK 23.1.7779620, but the following plugin(s) depend on a different Android NDK version:
+- flutter_embed_unity_2022_3_android requires Android NDK 28.2.13676358
+Fix this issue by using the highest Android NDK version (they are backward compatible).
+Add the following to F:\flutter\flutter_unity_embed_a1\android\app\build.gradle.kts:
+
+    android {
+        ndkVersion = "28.2.13676358"
+        ...
+    }
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): flutter_embed_unity_2022_3_android
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing 
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Running Gradle task 'assembleDebug'...                             20.3s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...          29.4s
+I/FlutterActivityAndFragmentDelegate(18734): If you are attempting to set --enable-dart-profiling via Intent extras to launch a Flutter component outside of using the Flutter CLI, note that support for setting engine flags on Android via Intent will soon be dropped; see https://github.com/flutter/flutter/issues/180686 for more information on this breaking change. To migrate, set --enable-dart-profiling or any other flags specified via Intent extras on the command line instead or see https://github.com/flutter/flutter/blob/main/docs/engine/Flutter-Android-Engine-Flags.md for alternative methods.
+D/FlutterJNI(18734): Beginning load of flutter...
+D/FlutterJNI(18734): flutter (null) was loaded normally!
+I/flutter (18734): [IMPORTANT:flutter/shell/common/shell.cc(528)] [Action Required]: Impeller opt-out deprecated.
+I/flutter (18734):     The application opted out of Impeller by either using the
+I/flutter (18734):     `--no-enable-impeller` flag or the
+I/flutter (18734):     `io.flutter.embedding.android.EnableImpeller` `AndroidManifest.xml` entry.
+I/flutter (18734):     These options are going to go away in an upcoming Flutter release. Remove
+I/flutter (18734):     the explicit opt-out. If you need to opt-out, please report a bug describing
+I/flutter (18734):     the issue.
+I/flutter (18734): 
+I/flutter (18734):     https://github.com/flutter/flutter/issues/new?template=02_bug.yml
+I/flutter (18734): 
+D/FlutterEmbedLog(18734): onAttachedToEngine
+D/FlutterEmbedLog(18734): onAttachedToActivity
+D/FlutterRenderer(18734): Width is zero. 0,0
+D/FlutterEmbedLog(18734): Activity resumed, resuming Unity
+Syncing files to device Pixel 2...                                  71ms

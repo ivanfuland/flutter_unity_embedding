@@ -1,0 +1,116 @@
+05-20 17:11:27.314 W/ActivityManager( 1185): Invalid packageName: com.example.flutter_unity_embed_a1
+05-20 17:11:56.561 E/PackageManager( 1185): Adding duplicate app id: 10707 name=com.example.flutter_unity_embed_a1
+05-20 17:11:56.740 V/BackupManagerService( 1185): restoreAtInstall pkg=com.example.flutter_unity_embed_a1 token=66 restoreSet=0
+05-20 17:11:56.785 W/BroadcastQueue( 1185): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.example.flutter_unity_embed_a1 flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+05-20 17:11:56.790 W/BroadcastQueue( 1185): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.example.flutter_unity_embed_a1 flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+05-20 17:11:56.796 W/BroadcastQueue( 1185): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.example.flutter_unity_embed_a1 flg=0x4000010 (has extras) } to com.android.vending/com.google.android.finsky.packagemonitor.impl.PackageMonitorReceiverImpl$RegisteredReceiver
+05-20 17:11:56.796 W/BroadcastQueue( 1185): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.example.flutter_unity_embed_a1 flg=0x4000010 (has extras) } to com.android.vending/com.google.android.finsky.packagemonitor.backgroundimpl.BackgroundPackageMonitorReceiverImpl$RegisteredReceiver
+05-20 17:11:56.796 W/BroadcastQueue( 1185): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.example.flutter_unity_embed_a1 flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+05-20 17:11:56.796 W/BroadcastQueue( 1185): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.example.flutter_unity_embed_a1 flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+05-20 17:11:57.045 I/ActivityTaskManager( 1185): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x30000000 cmp=com.example.flutter_unity_embed_a1/.MainActivity (has extras)} from uid 2000
+05-20 17:11:57.108 I/ActivityManager( 1185): Start proc 18734:com.example.flutter_unity_embed_a1/u0a707 for activity com.example.flutter_unity_embed_a1/.MainActivity
+05-20 17:11:57.163 W/SystemConfig(18639): No directory /product_services/etc/sysconfig, skipping
+05-20 17:11:57.654 W/ActivityTaskManager( 1185): Activity pause timeout for ActivityRecord{4318f3f u0 com.example.flutter_unity_embed_a1/.MainActivity t233}
+05-20 17:12:08.662 W/ActivityTaskManager( 1185): Activity stop timeout for ActivityRecord{4318f3f u0 com.example.flutter_unity_embed_a1/.MainActivity t233}
+05-20 17:12:15.397 I/ActivityTaskManager( 1185): Activity reported stop, but no longer stopping: ActivityRecord{4318f3f u0 com.example.flutter_unity_embed_a1/.MainActivity t233}
+05-20 17:12:15.428 I/ActivityTaskManager( 1185): Activity reported stop, but no longer stopping: ActivityRecord{4318f3f u0 com.example.flutter_unity_embed_a1/.MainActivity t233}
+05-20 17:12:44.741 I/VSC     (  836): @ 3452244.368: [VSC] Stopping sensor events for sensor 65537
+05-20 17:12:44.770 I/NearbySharing( 5061): Stopping scanning because Bluetooth is disabled.
+05-20 17:12:44.795 I/NearbySharing( 5061): Stopping Fast Init advertisement because Bluetooth is off.
+05-20 17:12:44.796 I/NearbySharing( 5061): Stopping advertising because Bluetooth is disabled.
+05-20 17:12:44.811 I/NearbySharing( 5061): Stopping FastInitiation scanning because visibility is hidden.
+05-20 17:12:44.831 D/FlutterEmbedLog(18734): Activity resumed, resuming Unity
+05-20 17:12:44.851 D/FlutterJNI(18734): Sending viewport metrics to the engine.
+05-20 17:12:44.908 I/DreamController( 1185): Stopping dream: name=ComponentInfo{com.android.systemui/com.android.systemui.doze.DozeService}, isTest=false, canDoze=true, userId=0
+05-20 17:12:44.922 I/VSC     (  836): @ 3452244.549: [VSC] Stopping sensor events for sensor 131074
+05-20 17:12:45.022 D/com.learntoflutter.flutter_embed_unity_android.platformView.UnityViewFactory@7923e40(18734): UnityViewFactory creating view 0
+05-20 17:12:45.036 I/GoogleInputMethodService( 6646): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.example.flutter_unity_embed_a1, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+05-20 17:12:45.135 I/FlutterEmbedLog(18734): Attached Unity to view
+05-20 17:12:45.144 I/FlutterEmbedLog(18734): Attached Unity to new view
+05-20 17:12:45.145 D/FlutterEmbedLog(18734): UnityPlatformView onFlutterViewAttached
+05-20 17:12:45.151 I/DisplayManagerService( 1185): Display device added: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 2, defaultModeId 2, supportedModes [{id=2, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:45.161 E/DisplayManagerService( 1185): Unable to populate viewport for display device: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 2, defaultModeId 2, supportedModes [{id=2, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:45.234 E/DisplayManagerService( 1185): Unable to populate viewport for display device: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 2, defaultModeId 2, supportedModes [{id=2, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:45.345 I/flutter (18734): FlutterEmbed: onPlatformViewCreated(0)
+05-20 17:12:45.411 D/FlutterEmbedLog(18734): UnityPlayerSingleton onWindowVisibilityChanged 0
+05-20 17:12:45.411 D/FlutterEmbedLog(18734): UnityPlayerSingleton became visible, so pausing and resuming Unity
+05-20 17:12:45.425 I/Unity   (14085): onDestroy
+05-20 17:12:45.456 I/Unity   (18734): MemoryManager: Using 'Dynamic Heap' Allocator.
+05-20 17:12:45.460 W/_unity_embed_a(18734): Accessing hidden method Ljava/lang/invoke/MethodHandles$Lookup;-><init>(Ljava/lang/Class;I)V (greylist, reflection)
+05-20 17:12:45.461 E/DisplayManagerService( 1185): Unable to populate viewport for display device: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 2, defaultModeId 2, supportedModes [{id=2, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:45.495 I/Unity   (18734): SystemInfo CPU = ARM64 FP ASIMD AES, Cores = 8, Memory = 3656mb
+05-20 17:12:45.495 I/Unity   (18734): SystemInfo ARM big.LITTLE configuration: 4 big (mask: 0xf0), 4 little (mask: 0xf)
+05-20 17:12:45.496 I/Unity   (18734): ApplicationInfo com.example.flutter_unity_embed_a1 version 1.0.0
+05-20 17:12:45.496 I/Unity   (18734): Built from '2022.3/respin/2022.3.62f2-4af31df585-v2' branch, Version '2022.3.62f3 (96770f904ca7)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+05-20 17:12:45.508 D/FlutterJNI(18734): Sending viewport metrics to the engine.
+05-20 17:12:45.702 W/InputDispatcher( 1185): Attempted to unregister already unregistered input channel 'fdc0eb5 com.netease.allstar/com.netease.l33androidplugin.MainActivity (server)'
+05-20 17:12:45.739 I/chatty  (18734): uid=10707(com.example.flutter_unity_embed_a1) UnityMain identical 14 lines
+05-20 17:12:45.755 I/Unity   (18734): Company Name: A1Spike
+05-20 17:12:45.755 I/Unity   (18734): Product Name: FlutterUnityEmbedA1
+05-20 17:12:45.770 D/Unity   (18734):  GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_sync GL_OES_vertex_half_float GL_OES_framebuffer_object GL_OES_rgb8_rgba8 GL_OES_compressed_ETC1_RGB8_texture GL_AMD_compressed_ATC_texture GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_hdr GL_OES_texture_compression_astc GL_OES_texture_npot GL_EXT_texture_filter_anisotropic GL_EXT_texture_format_BGRA8888 GL_OES_texture_3D GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_QCOM_alpha_test GL_OES_depth24 GL_OES_packed_depth_stencil GL_OES_depth_texture GL_OES_depth_texture_cube_map GL_EXT_sRGB GL_OES_texture_float GL_OES_texture_float_linear GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_EXT_texture_type_2_10_10_10_REV GL_EXT_texture_sRGB_decode GL_EXT_texture_format_sRGB_override GL_OES_element_index_uint GL_EXT_copy_image GL_EXT_geometry_shader GL_EXT_tessellation_shader GL_OES_texture_stencil8 GL_EXT_shader_io_blocks GL_OES_shader_image_atomic GL_OES_sample_variables GL_EXT_texture_border_clamp GL_EXT_EGL_i
+05-20 17:12:45.770 D/Unity   (18734): mage_external_wrap_modes GL_EXT_multisampled_render_to_texture GL_EXT_multisampled_render_to_texture2 GL_OES_shader_multisample_interpolation GL_EXT_texture_cube_map_array GL_EXT_draw_buffers_indexed GL_EXT_gpu_shader5 GL_EXT_robustness GL_EXT_texture_buffer GL_EXT_shader_framebuffer_fetch GL_ARM_shader_framebuffer_fetch_depth_stencil GL_OES_texture_storage_multisample_2d_array GL_OES_sample_shading GL_OES_get_program_binary GL_EXT_debug_label GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_QCOM_tiled_rendering GL_ANDROID_extension_pack_es31a GL_EXT_primitive_bounding_box GL_OES_standard_derivatives GL_OES_vertex_array_object GL_EXT_disjoint_timer_query GL_KHR_debug GL_EXT_YUV_target GL_EXT_sRGB_write_control GL_EXT_texture_norm16 GL_EXT_discard_framebuffer GL_OES_surfaceless_context GL_OVR_multiview GL_OVR_multiview2 GL_EXT_texture_sRGB_R8 GL_KHR_no_error GL_EXT_debug_marker GL_OES_EGL_image_external_essl3 GL_OVR_multiview_multisampled_render_to_texture GL_EXT_buffer_storage GL_EXT
+05-20 17:12:45.770 D/Unity   (18734): _external_buffer GL_EXT_blit_framebuffer_params GL_EXT_clip_cull_distance GL_EXT_protected_textures GL_EXT_shader_non_constant_global_initializers GL_QCOM_texture_foveated GL_QCOM_shader_framebuffer_fetch_noncoherent GL_QCOM_shader_framebuffer_fetch_rate GL_EXT_memory_object GL_EXT_memory_object_fd GL_EXT_EGL_image_array GL_NV_shader_noperspective_interpolation GL_KHR_robust_buffer_access_behavior GL_EXT_EGL_image_storage GL_EXT_blend_func_extended GL_EXT_clip_control GL_OES_texture_view
+05-20 17:12:47.304 D/WificondControl( 1185): Scan result ready event
+05-20 17:12:48.552 W/NotificationService( 1185): Toast already killed. pkg=android callback=android.widget.Toast$TN@a16d8c3
+05-20 17:12:49.341 W/Monkey  (19173): args: [-p, com.example.flutter_unity_embed_a1, -c, android.intent.category.LAUNCHER, 1]
+05-20 17:12:49.342 W/Monkey  (19173):  arg: "com.example.flutter_unity_embed_a1"
+05-20 17:12:49.342 W/Monkey  (19173): data="com.example.flutter_unity_embed_a1"
+05-20 17:12:49.373 W/BroadcastQueue( 1185): Skipping deliver [background] BroadcastRecord{5b6156c u-1 android.net.conn.CONNECTIVITY_CHANGE} to ReceiverList{6963735 19173 (unknown name)/2000/u-1 remote:7919dbe}: process gone or crashing
+05-20 17:12:49.380 I/ActivityTaskManager( 1185): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.example.flutter_unity_embed_a1/.MainActivity} from uid 2000
+05-20 17:12:49.387 D/FlutterEmbedLog(18734): Activity resumed, resuming Unity
+05-20 17:12:49.466 E/BufferQueueProducer(  690): [SurfaceView - Sys2030:com.example.flutter_unity_embed_a1/com.example.flutter_unity_embed_a1.MainActivity#0] dequeueBuffer: BufferQueue has no connected producer
+05-20 17:12:49.468 D/FlutterEmbedLog(18734): UnityPlayerSingleton onWindowVisibilityChanged 8
+05-20 17:12:49.469 I/DisplayManagerService( 1185): Display device changed state: "flutter-vd#0", OFF
+05-20 17:12:49.470 I/DisplayManagerService( 1185): Display device removed: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 2, defaultModeId 2, supportedModes [{id=2, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state OFF, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:49.472 I/DisplayManagerService( 1185): Display device added: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 3, defaultModeId 3, supportedModes [{id=3, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:49.473 E/DisplayManagerService( 1185): Unable to populate viewport for display device: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 3, defaultModeId 3, supportedModes [{id=3, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:49.491 E/BufferQueueProducer(18734): [SurfaceTexture-0-18734-0] connect: already connected (cur=1 req=1)
+05-20 17:12:49.545 E/DisplayManagerService( 1185): Unable to populate viewport for display device: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 3, defaultModeId 3, supportedModes [{id=3, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:49.567 D/FlutterEmbedLog(18734): Activity resumed, resuming Unity
+05-20 17:12:49.571 I/GoogleInputMethodService( 6646): GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.example.flutter_unity_embed_a1, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+05-20 17:12:49.572 I/DisplayManagerService( 1185): Display device changed state: "flutter-vd#0", OFF
+05-20 17:12:49.573 I/DisplayManagerService( 1185): Display device removed: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 3, defaultModeId 3, supportedModes [{id=3, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state OFF, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:49.575 I/DisplayManagerService( 1185): Display device added: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 4, defaultModeId 4, supportedModes [{id=4, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:49.576 E/DisplayManagerService( 1185): Unable to populate viewport for display device: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 4, defaultModeId 4, supportedModes [{id=4, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:49.582 E/BufferQueueProducer(18734): [SurfaceTexture-0-18734-0] connect: already connected (cur=1 req=1)
+05-20 17:12:49.610 E/DisplayManagerService( 1185): Unable to populate viewport for display device: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 4, defaultModeId 4, supportedModes [{id=4, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:12:49.630 D/FlutterJNI(18734): Sending viewport metrics to the engine.
+05-20 17:12:49.632 D/FlutterEmbedLog(18734): UnityPlayerSingleton onWindowVisibilityChanged 0
+05-20 17:12:49.632 D/FlutterEmbedLog(18734): UnityPlayerSingleton became visible, so pausing and resuming Unity
+05-20 17:12:49.646 E/BufferQueueProducer(  690): [SurfaceView - Sys2030:com.example.flutter_unity_embed_a1/com.example.flutter_unity_embed_a1.MainActivity#0] disconnect: not connected (req=1)
+05-20 17:12:49.676 E/DisplayManagerService( 1185): Unable to populate viewport for display device: DisplayDeviceInfo{"flutter-vd#0": uniqueId="virtual:com.example.flutter_unity_embed_a1,10707,flutter-vd#0,0", 1080 x 1101, modeId 4, defaultModeId 4, supportedModes [{id=4, width=1080, height=1101, fps=60.0}], colorMode 0, supportedColorModes [0], HdrCapabilities null, density 420, 420.0 x 420.0 dpi, appVsyncOff 0, presDeadline 16666666, touch NONE, rotation 0, type VIRTUAL, state ON, owner com.example.flutter_unity_embed_a1 (uid 10707), FLAG_PRIVATE, FLAG_NEVER_BLANK, FLAG_OWN_CONTENT_ONLY}
+05-20 17:13:12.392 D/WificondControl( 1185): Scan result ready event
+05-20 17:13:23.513 I/Unity   (18734): A1Bridge received: ping
+05-20 17:13:23.513 I/Unity   (18734): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+05-20 17:13:23.513 I/Unity   (18734): UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+05-20 17:13:23.513 I/Unity   (18734): UnityEngine.Logger:Log(LogType, Object)
+05-20 17:13:23.513 I/Unity   (18734): UnityEngine.Debug:Log(Object)
+05-20 17:13:23.513 I/Unity   (18734): A1Bridge:ReceiveFromFlutter(String)
+05-20 17:13:23.513 I/Unity   (18734): 
+05-20 17:13:24.671 I/Unity   (18734): A1Bridge received: changeColor
+05-20 17:13:24.671 I/Unity   (18734): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+05-20 17:13:24.671 I/Unity   (18734): UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+05-20 17:13:24.671 I/Unity   (18734): UnityEngine.Logger:Log(LogType, Object)
+05-20 17:13:24.671 I/Unity   (18734): UnityEngine.Debug:Log(Object)
+05-20 17:13:24.671 I/Unity   (18734): A1Bridge:ReceiveFromFlutter(String)
+05-20 17:13:24.671 I/Unity   (18734): 
+05-20 17:13:25.905 I/Unity   (18734): A1Bridge received: rotate
+05-20 17:13:25.905 I/Unity   (18734): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+05-20 17:13:25.905 I/Unity   (18734): UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+05-20 17:13:25.905 I/Unity   (18734): UnityEngine.Logger:Log(LogType, Object)
+05-20 17:13:25.905 I/Unity   (18734): UnityEngine.Debug:Log(Object)
+05-20 17:13:25.905 I/Unity   (18734): A1Bridge:ReceiveFromFlutter(String)
+05-20 17:13:25.905 I/Unity   (18734): 
+05-20 17:13:51.379 I/MediaProvider(10192): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///sdcard/a1_pixel2_clicked.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+05-20 17:13:51.394 I/MediaProvider(10192): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///sdcard/a1_pixel2_clicked.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+05-20 17:13:52.237 D/WificondControl( 1185): Scan result ready event
+05-20 17:14:01.984 W/CAM_SpecTypeMeta(18967): Ignoring metadata for file which is not an image /storage/emulated/0/a1_pixel2_clicked.png
+05-20 17:14:11.094 I/Unity   (18734): A1Bridge received: ping
+05-20 17:14:11.094 I/Unity   (18734): UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+05-20 17:14:11.094 I/Unity   (18734): UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+05-20 17:14:11.094 I/Unity   (18734): UnityEngine.Logger:Log(LogType, Object)
+05-20 17:14:11.094 I/Unity   (18734): UnityEngine.Debug:Log(Object)
+05-20 17:14:11.094 I/Unity   (18734): A1Bridge:ReceiveFromFlutter(String)
+05-20 17:14:11.094 I/Unity   (18734): 
+05-20 17:14:12.645 I/MediaProvider(10192): Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///sdcard/a1_pixel2_pong.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }
+05-20 17:14:12.667 I/MediaProvider(10192): End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///sdcard/a1_pixel2_pong.png flg=0x1400010 cmp=com.android.providers.media/.MediaService }

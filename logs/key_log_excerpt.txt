@@ -1,0 +1,23 @@
+# Key Log Excerpts
+
+## Unity Export
+Built from '2022.3/respin/2022.3.62f2-4af31df585-v2' branch; Version is '2022.3.62f3 (96770f904ca7) revision 9860879'; Using compiler version '192829333'; Build Type 'Release'
+Build Finished, Result: Success.
+Transforming Unity export for Flutter integration complete
+
+## Flutter Run
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...          29.4s
+D/FlutterEmbedLog(18734): onAttachedToEngine
+D/FlutterEmbedLog(18734): onAttachedToActivity
+D/FlutterEmbedLog(18734): Activity resumed, resuming Unity
+
+## ADB Logcat
+05-20 17:12:45.135 I/FlutterEmbedLog(18734): Attached Unity to view
+05-20 17:12:45.144 I/FlutterEmbedLog(18734): Attached Unity to new view
+05-20 17:12:45.345 I/flutter (18734): FlutterEmbed: onPlatformViewCreated(0)
+05-20 17:12:45.496 I/Unity   (18734): Built from '2022.3/respin/2022.3.62f2-4af31df585-v2' branch, Version '2022.3.62f3 (96770f904ca7)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+05-20 17:13:23.513 I/Unity   (18734): A1Bridge received: ping
+05-20 17:13:24.671 I/Unity   (18734): A1Bridge received: changeColor
+05-20 17:13:25.905 I/Unity   (18734): A1Bridge received: rotate
+05-20 17:14:11.094 I/Unity   (18734): A1Bridge received: ping
