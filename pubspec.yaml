@@ -48,6 +48,33 @@ dev_dependencies:
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
 
+dependency_overrides:
+  flutter_embed_unity:
+    git:
+      url: https://github.com/ivanfuland/flutter_embed_unity.git
+      ref: 32d6b2d28c15616a274853631942dcff4dcffed2
+      path: flutter_embed_unity
+  flutter_embed_unity_platform_interface:
+    git:
+      url: https://github.com/ivanfuland/flutter_embed_unity.git
+      ref: 32d6b2d28c15616a274853631942dcff4dcffed2
+      path: flutter_embed_unity_platform_interface
+  flutter_embed_unity_2022_3_android:
+    git:
+      url: https://github.com/ivanfuland/flutter_embed_unity.git
+      ref: 32d6b2d28c15616a274853631942dcff4dcffed2
+      path: flutter_embed_unity_2022_3_android
+  flutter_embed_unity_2022_3_ios:
+    git:
+      url: https://github.com/ivanfuland/flutter_embed_unity.git
+      ref: 32d6b2d28c15616a274853631942dcff4dcffed2
+      path: flutter_embed_unity_2022_3_ios
+  flutter_embed_unity_6000_0_android:
+    git:
+      url: https://github.com/ivanfuland/flutter_embed_unity.git
+      ref: 32d6b2d28c15616a274853631942dcff4dcffed2
+      path: flutter_embed_unity_6000_0_android
+
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
