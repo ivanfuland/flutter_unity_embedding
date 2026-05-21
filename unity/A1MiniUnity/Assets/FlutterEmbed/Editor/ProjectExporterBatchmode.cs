@@ -51,6 +51,8 @@ public class ProjectExporterBatchmode
         }
 
         Debug.Log("Exporting Android project in batchmode.");
+        EditorUserBuildSettings.exportAsGoogleAndroidProject = true;
+        Debug.Log("FlutterEmbed: Android export project mode enabled for batch export");
       
         ProjectExportCheckerResult result = projectExportChecker.PreCheckAndroid();
 
